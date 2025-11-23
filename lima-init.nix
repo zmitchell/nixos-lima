@@ -22,7 +22,7 @@ let
     export PATH=${pkgs.lib.makeBinPath [ pkgs.shadow pkgs.gawk pkgs.mount ]}:$PATH
 
     # Create user
-    LIMA_CIDATA_HOMEDIR="/home/$LIMA_CIDATA_USER.linux"
+    LIMA_CIDATA_HOMEDIR="/home/$LIMA_CIDATA_HOME"
     id -u "$LIMA_CIDATA_USER" >/dev/null 2>&1 || useradd --home-dir "$LIMA_CIDATA_HOMEDIR" --create-home --uid "$LIMA_CIDATA_UID" "$LIMA_CIDATA_USER"
 
     # Add user to sudoers
